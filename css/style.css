@@ -1,0 +1,8 @@
+body {
+  font-family: Arial;
+  background-color: #24353f;
+}
+
+a:hover {
+  text-decoration: underline !important;
+}
